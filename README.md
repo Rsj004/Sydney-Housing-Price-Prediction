@@ -8,6 +8,17 @@ The main objective is to identify factors influencing property prices and develo
 
 This project was originally developed as part of my Machine Learning coursework at Deakin University and is included in my data analytics portfolio.
 
+## Application Preview
+
+![Sydney Housing Price Prediction Application](application_demo.png)
+
+The interactive Streamlit application estimates property prices
+based on user-selected property characteristics.
+
+**Example Prediction:** $1,392,190 AUD for a one-bedroom
+townhouse in Bondi.
+
+*This prediction is a model-generated estimate, not a professional property valuation.*
 ## Project Objectives
 
 - Clean and preprocess real estate data.
