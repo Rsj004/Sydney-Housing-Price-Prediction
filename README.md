@@ -1,2 +1,2 @@
-# SIT307-8.1D-ML-Project
+# Sydney-Housing-Price-Prediction
 Machine Learning property price prediction project
