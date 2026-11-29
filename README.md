@@ -1,2 +1,2 @@
 # Sydney-Housing-Price-Prediction
-Machine Learning property price prediction project
+An end-to-end data analysis and machine learning project exploring Sydney housing data and predicting property prices using Python and Random Forest regression.
