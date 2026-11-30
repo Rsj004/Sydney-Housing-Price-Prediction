@@ -1,5 +1,12 @@
 # Sydney Housing Price Prediction
 
+## Live Application
+
+[Launch Sydney Property Analytics](https://sydney-property-analytics.streamlit.app)
+
+Explore the interactive application and estimate property
+prices across Bondi, Blacktown and Parramatta.
+
 ## Project Overview
 
 This project explores the Sydney housing market through data analysis, visualisation and machine learning. It focuses on property sales across three Sydney suburbs: Bondi, Blacktown and Parramatta.
