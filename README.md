@@ -17,7 +17,7 @@ This project was originally developed as part of my Machine Learning coursework 
 
 ## Application Preview
 
-![Sydney Housing Price Prediction Application](application_demo.png)
+![Sydney Housing Price Prediction Application](application_demo1.png)
 
 The interactive Streamlit application estimates property prices
 based on user-selected property characteristics.
